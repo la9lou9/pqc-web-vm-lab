@@ -1,0 +1,48 @@
+# Vagrant
+.vagrant/
+*.log
+
+# Results and temporary data
+results/*.csv
+results/*.meta
+results/*.txt
+
+# Keep the .gitkeep files
+!results/.gitkeep
+!kibana/exports/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# SSH keys and sensitive data
+*.pem
+*.key
+!*.key.example
+private_key
+
+# Ansible
+*.retry
+.ansible/
+
+# Temporary files
+*.tmp
+*.bak
